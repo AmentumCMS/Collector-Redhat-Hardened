@@ -6,8 +6,9 @@ registry.access.redhat.com:
         hi/nodejs: ^22-fips$|^22-fips-builder$|^24-fips$|^24-fips-builder$|^26-fips$|^26-fips-builder$
         hi/python: ^3-fips$|^3-fips-builder$
         hi/postgresql: ^18-fips$|^18-fips-builder$
+        hi/rabbitmq: ^4.4$|^4.4-builder$
+        hi/kafka: ^4.4$|^4.4-builder$
         hi/curl: ^8-fips$|^8-fips-builder$
-        hi/rabbitmq: ^4.3$|^4.3-builder$
         hi/kubectl: ^1$|^1-builder$
         hi/syft: ^latest$|^latest-builder$
         hi/grype: ^latest$|^latest-builder$
